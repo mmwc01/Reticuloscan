@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReticuloScan</title>
+    <script type="module" crossorigin src="/assets/index-CdWvt11e.js"></script>
+  </head>
+  <script>
+    // Track readiness
+    window.__opencvReady = new Promise((resolve) => {
+      window.__resolveOpenCV = resolve;
+    });
+  </script>
+  
+  <script
+    async
+    src="https://docs.opencv.org/4.x/opencv.js"
+    onload="cv['onRuntimeInitialized']=()=>window.__resolveOpenCV(true)"
+  ></script>  
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
