@@ -230,36 +230,12 @@ export default function App() {
         }}
       >
         <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
-          <div
-            style={{
-              width: 34,
-              height: 34,
-              borderRadius: 10,
-              background: `linear-gradient(135deg, ${COLORS.accent}, ${COLORS.reticulocyte})`,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center"
-            }}
-          >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <circle cx="10" cy="10" r="5.2" stroke={COLORS.bg} strokeWidth="2.2" />
-              <circle cx="10" cy="10" r="2.1" fill={COLORS.bg} opacity="0.9" />
-              <path d="M13.8 13.8L20 20" stroke={COLORS.bg} strokeWidth="2.2" strokeLinecap="round" />
-              <path
-                d="M6.6 10.1l1.6 1.6M8.2 10.1l-1.6 1.6"
-                stroke={COLORS.bg}
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                opacity="0.9"
-              />
-            </svg>
-          </div>
           <div>
             <div style={{ fontWeight: 800, letterSpacing: 2, color: COLORS.accent }}>
               RETICULO<span style={{ color: COLORS.reticulocyte }}>SCAN</span>
             </div>
             <div style={{ fontSize: 10, color: COLORS.textMuted, letterSpacing: 2 }}>
-              SMEAR ANALYZER (OpenCV Free)
+              RETICULOCYTE SMEAR ANALYZER
             </div>
           </div>
         </div>
