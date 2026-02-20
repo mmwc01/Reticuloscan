@@ -400,46 +400,6 @@ export default function App() {
                 )}
 
                 {/* OpenCV tuning */}
-                <div style={{ marginTop: 14 }}>
-                  <div style={{ fontSize: 10, color: COLORS.textMuted, letterSpacing: 2, marginBottom: 8 }}>OPENCV TUNING</div>
-                  <div style={{ marginBottom: 10 }}>
-                    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                      <div style={{ fontSize: 11, color: COLORS.textMuted }}>Min radius: <b style={{ color: COLORS.text }}>{cvMinRadius}px</b></div>
-                      <RadiusPreview r={cvMinRadius} />
-                    </div>
-                    <input type="range" min={6} max={30} step={1} value={cvMinRadius}
-                      onChange={e => setCvMinRadius(parseInt(e.target.value, 10))} style={{ width: "100%" }} />
-                  </div>
-                  <div style={{ marginBottom: 10 }}>
-                    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                      <div style={{ fontSize: 11, color: COLORS.textMuted }}>Max radius: <b style={{ color: COLORS.text }}>{cvMaxRadius}px</b></div>
-                      <RadiusPreview r={cvMaxRadius} />
-                    </div>
-                    <input type="range" min={30} max={140} step={1} value={cvMaxRadius}
-                      onChange={e => setCvMaxRadius(parseInt(e.target.value, 10))} style={{ width: "100%" }} />
-                  </div>
-                  <div style={{ marginBottom: 10 }}>
-                    <div style={{ fontSize: 10, color: COLORS.textMuted, marginBottom: 4 }}>
-                      Speckle coverage: {(cvBlueThreshold * 100).toFixed(2)}% of cell area
-                    </div>
-                    <input type="range" min={0.001} max={0.05} step={0.001} value={cvBlueThreshold}
-                      onChange={e => setCvBlueThreshold(parseFloat(e.target.value))} style={{ width: "100%" }} />
-                  </div>
-                  <div style={{ marginBottom: 10 }}>
-                    <div style={{ fontSize: 10, color: COLORS.textMuted, marginBottom: 4 }}>
-                      Speckle strictness (K): <b style={{ color: COLORS.text }}>{cvSpeckleK.toFixed(1)}</b>
-                    </div>
-                    <input type="range" min={1.5} max={5.0} step={0.1} value={cvSpeckleK}
-                      onChange={e => setCvSpeckleK(parseFloat(e.target.value))} style={{ width: "100%" }} />
-                  </div>
-                  <div style={{ marginBottom: 10 }}>
-                    <div style={{ fontSize: 10, color: COLORS.textMuted, marginBottom: 4 }}>
-                      Texture threshold (lapVar): <b style={{ color: COLORS.text }}>{cvLapVarMin}</b>
-                    </div>
-                    <input type="range" min={5} max={80} step={1} value={cvLapVarMin}
-                      onChange={e => setCvLapVarMin(parseInt(e.target.value))} style={{ width: "100%" }} />
-                  </div>
-                </div>
               </div>
             )}
           </aside>
