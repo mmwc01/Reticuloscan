@@ -364,7 +364,7 @@ export default function App() {
                             border: `1px solid ${mode === m ? COLORS.accent : COLORS.border}`,
                             background: mode === m ? `${COLORS.accent}20` : "transparent",
                             color: COLORS.text, cursor: "pointer" }}>
-                          {m === "view" ? "👁" : m === "add" ? "➕" : "🚫"}
+                          {m === "view" ? "View only" : m === "add" ? "Add Cell" : "Remove Cell"}
                         </button>
                       ))}
                     </div>
