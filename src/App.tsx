@@ -248,7 +248,7 @@ export default function App() {
               <div style={{ background: `${COLORS.accent}14`, borderBottom: `1px solid ${COLORS.accent}33`,
                 padding: "10px 14px", fontSize: 11, color: COLORS.accent, lineHeight: 1.6 }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-                  <div style={{ fontWeight: "bold", letterSpacing: 1, marginBottom: 4 }}>👋 DEMO SLIDE LOADED</div>
+                  <div style={{ fontWeight: "bold", letterSpacing: 1, marginBottom: 4 }}>DEMO SLIDE LOADED</div>
                   <button onClick={() => setShowDemoBanner(false)}
                     style={{ background: "none", border: "none", color: COLORS.textMuted, cursor: "pointer", fontSize: 14, lineHeight: 1, padding: 0 }}>
                     ✕
